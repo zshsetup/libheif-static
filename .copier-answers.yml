@@ -1,5 +1,5 @@
 # Changes here will be overwritten by Copier
-_commit: 0182cc3
+_commit: ad48c30
 _src_path: gh:audivir/copier-template
 description: Static build of libheif and its codec dependencies
 github_org: zshsetup
